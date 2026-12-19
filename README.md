@@ -1,14 +1,13 @@
 # Robust Recurrent Deep Network (R2DN)
 
-This repository contains the code associated with our paper [*R2DN: Scalable Parameterization of Contracting and Lipschitz Recurrent Deep Networks*](https://arxiv.org/abs/2504.01250) (Barbara, Wang, & Manchester, accepted to CDC 2026).
-
-Included are JAX implementations of each of the following robust neural models:
+This repository contains the code associated with our paper [*R2DN: Scalable Parameterization of Contracting and Lipschitz Recurrent Deep Networks*](https://arxiv.org/abs/2504.01250) (Barbara, Wang, & Manchester, accepted to CDC 2026). Included are JAX implementations of each of the following robust neural models:
 
 - The Sandwich layer and corresponding Lipschitz Bounded Deep Network from [Wang & Manchester (ICML 2023)](https://proceedings.mlr.press/v202/wang23v.html).
-- Contracting, Lipschitz, and (Q,S,R)-dissipative Recurrent Equilibrium Networks (RENs) from [Revay, Wang, & Manchester (TAC 2023)](https://ieeexplore.ieee.org/document/10179161).
-- Contracting Robust Recurrent Deep Networks (R2DNs) from our current work.
+- Contracting, Lipschitz, and incrementally dissipative Recurrent Equilibrium Networks (RENs) from [Revay, Wang, & Manchester (TAC 2023)](https://ieeexplore.ieee.org/document/10179161).
+- Contracting Robust Recurrent Deep Networks (R2DNs) from this paper.
 
-Robust neural models are included in the `robustnn/` directory. Scripts used to generate the results in the paper are in the `examples/` directory. For the latest implementations of robust NNs, see [https://github.com/acfr/RobustNeuralNetworks](https://github.com/acfr/RobustNeuralNetworks).
+> [!WARNING]
+> This package is not actively maintained. For new and up-to-date robust neural networks, check out [RobustNeuralNetworks](https://github.com/acfr/RobustNeuralNetworks).
 
 ## Installation and Usage
 
@@ -40,7 +39,7 @@ To run all the experiments, process the results, and reproduce the figures from 
 
     ./run.sh
 
-All code was tested and developed in Ubuntu 26.04 with CUDA 13.2 and Python 3.12.14.
+All code was tested and developed in Ubuntu 26.04 with CUDA 13.2 and Python 3.12.14. Robust neural models are included in the `robustnn/` directory. Scripts used to generate the results in the paper are in the `examples/` directory. 
 
 ## Contact
 
