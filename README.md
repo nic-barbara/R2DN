@@ -2,8 +2,8 @@
 
 This repository contains the code associated with our paper [*R2DN: Scalable Parameterization of Contracting and Lipschitz Recurrent Deep Networks*](https://arxiv.org/abs/2504.01250) (Barbara, Wang, & Manchester, accepted to CDC 2026). Included are JAX implementations of each of the following robust neural models:
 
-- The Sandwich layer and corresponding Lipschitz Bounded Deep Network from [Wang & Manchester (ICML 2023)](https://proceedings.mlr.press/v202/wang23v.html).
-- Contracting, Lipschitz, and incrementally dissipative Recurrent Equilibrium Networks (RENs) from [Revay, Wang, & Manchester (TAC 2023)](https://ieeexplore.ieee.org/document/10179161).
+- The Sandwich layer and Lipschitz Bounded Deep Network from [Wang & Manchester (ICML 2023)](https://proceedings.mlr.press/v202/wang23v.html).
+- Contracting, Lipschitz, and incrementally dissipative RENs from [Revay, Wang, & Manchester (TAC 2023)](https://ieeexplore.ieee.org/document/10179161).
 - Contracting Robust Recurrent Deep Networks (R2DNs) from this paper.
 
 > [!WARNING]
